@@ -191,6 +191,3 @@ O `ping` para Laptop4 (VLAN 20) continua falhando, o que confirma que as VLANs s
 ### 7.3 Laptop1 → Laptop4 (VLAN 20): sucesso
 
 ![ping Laptop1 Laptop4](evidencias/ping-laptop1-laptop4-vlan20.jpg)
-
-## 8. Conclusão
-Todas as portas de interligação das camadas de acesso, distribuição e núcleo foram configuradas como trunk 802.1Q, restritas às VLANs 10 e 20. Os testes mostram comunicação fim a fim dentro de cada VLAN entre ramos opostos da topologia, mantendo o isolamento entre Alunos e Visitantes.
